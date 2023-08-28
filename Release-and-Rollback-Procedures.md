@@ -13,7 +13,7 @@
 ![image](https://user-images.githubusercontent.com/25675046/124157841-d6c5cb80-da5e-11eb-9acd-c0b3ef45e1df.png)
 - On the GitHub Actions Page, you should see the release version among the most recent builds:
 ![image](https://user-images.githubusercontent.com/25675046/124158308-5d7aa880-da5f-11eb-82d7-d50e230feeff.png)
-- Log into SOAR, select Apps, search for your app and verify that the version in the drop down reflects the tag you just released.
+- Log into SOAR, select Apps, search for your app and verify that the version in the drop down reflects the tag released.
 ![image](https://github.com/techservicesillinois/splunk-soar-template/assets/4566388/166297c0-675b-4651-aefa-dc75cd046298)
 
 ## Rollback
