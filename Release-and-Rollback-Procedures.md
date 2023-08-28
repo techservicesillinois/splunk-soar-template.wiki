@@ -17,26 +17,6 @@
 ![image](https://github.com/techservicesillinois/splunk-soar-template/assets/4566388/166297c0-675b-4651-aefa-dc75cd046298)
 
 ## Rollback
-### Note: Deleting a release will not remove any code or tags
-- Visit [SecOps-Tools Releases Page](https://github.com/techservicesillinois/SecOps-Tools/releases)
-- Select the latest release  
-![image](https://user-images.githubusercontent.com/25675046/124159320-a3843c00-da60-11eb-8eeb-05ff38474fe3.png)
-- Delete the latest release  
-![image](https://user-images.githubusercontent.com/25675046/124159364-b26aee80-da60-11eb-8543-730b7dc9550d.png)
-- Confirm deletion  
-![image](https://user-images.githubusercontent.com/25675046/124159470-d1698080-da60-11eb-9f6d-ba4d4f2231ed.png)
-- Edit previous release, **which is now the latest release**, to kick off redeployment
-  ![image](https://user-images.githubusercontent.com/25675046/124160277-b9463100-da61-11eb-8a8b-ed43161bc29f.png)
-  - Add a note that this is a rollback in the description; include a reason and the date  
-  ![image](https://user-images.githubusercontent.com/25675046/124160652-1641e700-da62-11eb-8d73-bf560257deeb.png)
-  - Click "Update release"
-- Once clicked, rollback will deploy
-- On the [GitHub Actions Page](https://github.com/techservicesillinois/SecOps-Tools/actions), you should see the release version among the most recent builds:
-![image](https://user-images.githubusercontent.com/25675046/124158308-5d7aa880-da5f-11eb-82d7-d50e230feeff.png)
-- Optionally, login via SSH and verify the un-installation completed.
-```sh
-$ ssh <netid>@csoctools01.techservices.illinois.edu
-$ # Complete your 2-factor login 
-$ pip3 list | grep SecOpsTools
-SecOpsTools            0.4.0
-```
+- Log into SOAR, select Apps, search for your app and select the previous version from the dropdown list
+![image](https://github.com/techservicesillinois/splunk-soar-template/assets/4566388/95d22b26-be1f-4d5a-ae4d-4a43d72c0213)
+
